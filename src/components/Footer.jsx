@@ -75,7 +75,7 @@ export default function Footer() {
             ))}
             <div className="flex gap-2">
               <span className="text-white font-semibold w-24 flex-shrink-0">Address:</span>
-              <span className="text-slate-300 text-xs leading-relaxed">2nd Floor, Building A, South Gate, West Lake Science and Technology Entrepreneurship Park, Yangzhou City, Jiangsu Province, China</span>
+              <span className="text-slate-300 text-xs leading-relaxed">22A Mike Ichie street, Emma Abimbola Lekki Lagos</span>
             </div>
           </div>
         </div>
@@ -113,9 +113,8 @@ export default function Footer() {
             <h4 className="text-white font-bold text-sm mb-6 tracking-wide">Contact Us</h4>
             <div className="space-y-3 text-sm">
               {[
-                { label: "Email:", value: "alex@cndongtai.com" },
-                { label: "Sales Call:", value: "17715121028" },
-                { label: "Fax:", value: "0514-82880056" },
+                { label: "Email:", value: "info@kingsglobalplatform.com" },
+                { label: "Sales Call:", value: "+2349027934520" },
               ].map(({ label, value }) => (
                 <div key={label} className="flex gap-2">
                   <span className="text-white font-semibold w-24 flex-shrink-0">{label}</span>
@@ -124,7 +123,7 @@ export default function Footer() {
               ))}
               <div className="flex gap-2">
                 <span className="text-white font-semibold w-24 flex-shrink-0 leading-relaxed">Company Address:</span>
-                <span className="text-slate-300 leading-relaxed">2nd Floor, Building A, South Gate, West Lake Science and Technology Entrepreneurship Park, Yangzhou City, Jiangsu Province, China</span>
+                <span className="text-slate-300 leading-relaxed">22A Mike Ichie street, Emma Abimbola Lekki Lagos</span>
               </div>
             </div>
           </div>
@@ -143,7 +142,7 @@ export default function Footer() {
           </span>
           <div className="flex items-center gap-6 md:gap-8">
             <div className="text-center md:text-right">
-              <p className="text-slate-400 text-xs">Copyright © 2025 Kings Energy Co., Ltd.</p>
+              <p className="text-slate-400 text-xs">Copyright © 2026 Kings Energy Co., Ltd.</p>
               <p className="text-slate-400 text-xs mt-1">Powered by Kings Energy</p>
             </div>
             <button
